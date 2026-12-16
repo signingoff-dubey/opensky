@@ -134,7 +134,7 @@ first step while you are still explaining the rest. When it asks before a risky
 step, say "yes" or "no" ("no, send it to Alex" works too). The mic button turns
 the microphone off and on. In a room where other people talk, turn on *Only
 start a task when I say "Sky" first* in Settings, and OpenSky then ignores
-sentences that don't start with "Sky" ("Sky, open my downloads"). A small dot at the top middle of the screen is always there: blue while
+sentences that don't start with "Sky" ("Sky, open my downloads"). A cursor at the top centre of the screen shows its status: blue while
 OpenSky listens (it swells as you speak), amber while it works, grey when the
 microphone is off. Click it to open the bar, or press **Ctrl+Alt+Space** to
 have it take your next sentence. OpenSky keeps running in the tray until you say "Quit OpenSky" (or

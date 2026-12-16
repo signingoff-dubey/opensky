@@ -131,7 +131,7 @@ function createOverlay(): void {
   });
 }
 
-const BEACON = { size: 40, top: 4 }; // a small dot, top middle of the screen, always there
+const BEACON = { size: 40, top: 4 }; // the status cursor at the top centre
 
 function placeBeacon(): void {
   const area = screen.getPrimaryDisplay().workArea;
@@ -240,7 +240,9 @@ function openSettings(): void {
 }
 
 function createTray(): void {
-  const image = nativeImage.createFromPath(asset('tray.png')).resize({ width: 16, height: 16 });
+  const mac = process.platform === 'darwin';
+  const image = nativeImage.createFromPath(asset(mac ? 'tray-template.png' : 'tray.png')).resize({ width: 16, height: 16 });
+  if (mac) image.setTemplateImage(true);
   tray = new Tray(image);
   tray.setToolTip('OpenSky');
   tray.setContextMenu(

@@ -1,5 +1,4 @@
-// The always-visible dot at the top of the screen: grey when muted, blue while listening,
-// amber while working; it swells with the voice it hears. A click opens the bar.
+// The cursor at the top of the screen shows mic and activity status. A click opens the bar.
 import type { EngineEvent } from '../shared/ipc';
 
 const api = window.opensky;
